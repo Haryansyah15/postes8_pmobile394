@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "853480476980",
+    "firebase_url": "https://nugroho394-dbf8a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "nugroho394-dbf8a",
+    "storage_bucket": "nugroho394-dbf8a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853480476980:android:7830b1c0377e2b4edd9561",
+        "android_client_info": {
+          "package_name": "com.nemesis.prak8_394"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdcbnsiU64uExFzHe73acIioW6VDAqPhg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
